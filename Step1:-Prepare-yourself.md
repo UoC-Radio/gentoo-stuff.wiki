@@ -1,5 +1,3 @@
-## Step1: Prepare yourself
-
 Before you start make sure to read the AMD64 Gentoo Handbook and understand the installation process of a standard Gentoo installation and in general how Gentoo works:
 https://wiki.gentoo.org/wiki/Handbook:AMD64
 
