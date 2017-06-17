@@ -10,5 +10,7 @@ WiP
 
 ### For more infos
 https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Kernel
+
 https://wiki.gentoo.org/wiki/Kernel/Gentoo_Kernel_Configuration_Guide
+
 https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Bootloader
