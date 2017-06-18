@@ -105,6 +105,11 @@ We are going to need these later and / or are being used by our scripts. Note, l
 
 `emerge -va ccache`
 
+### Install gentoo-keys
+Since we want to verify the signatures on portage tree, we need to get the gpg keys from Gentoo
+
+`emerge -va gentoo-keys`
+
 
 ### Enable GRAPHITE/LTO
 Time to turn ccache and GRAPHITE/LTO, revert any changes to /etc/portage/make.conf by removing any changes from the local git repository clone:
