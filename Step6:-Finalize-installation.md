@@ -66,3 +66,5 @@ and we also suggest that you try out using Wayland instead of X, just use the pr
 https://wiki.gentoo.org/wiki/Systemd
 
 https://wiki.gentoo.org/wiki/Fontconfig
+
+https://forums.gentoo.org/viewtopic-t-993030.html
